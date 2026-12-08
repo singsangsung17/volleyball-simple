@@ -93,11 +93,11 @@ main { max-width: 760px; margin: 0 auto; padding: 20px 16px 60px; }
 .player.tap { cursor: pointer; }
 .player.picked { outline: 4px solid var(--back); }
 
-.pname { display: block; font-size: 16px; font-weight: 600; }
+.pname { display: block; font-size: 24px; font-weight: 600; }
 .pzone { display: block; font-size: 12px; opacity: 0.6; }
 
 .player.small { min-width: 44px; padding: 5px 3px; }
-.player.small .pname { font-size: 12px; }
+.player.small .pname { font-size: 18px; }
 .player.small .pzone { display: none; }
 
 .phase { display: flex; gap: 8px; margin-bottom: 16px; }
